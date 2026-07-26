@@ -1,16 +1,42 @@
-## Hi there 👋
+![](https://komarev.com/ghpvc/?username=Mohannad-SH7&label=Profile+Views)
 
-<!--
-**Mohannad-SH7/Mohannad-SH7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohannad Sboul 👋 
 
-Here are some ideas to get you started:
+### AWS Solutions Architect | Full Stack Developer | IT Trainer
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,flutter,java,unity,linux)](https://skillicons.dev)
+
+### Technologies
+
+- Flutter
+- React
+- Spring Boot
+- Linux
+
+---
+
+## Featured Projects
+
+### 📱 Flutter Weather App
+
+Real-time weather application built with Flutter and REST APIs.
+
+🔗 https://github.com/DotHW/h03.git
+
+---
+
+### 🛒 MERN E-Commerce Store
+
+Full-stack e-commerce application using MongoDB, Express, React, and Node.js.
+
+🔗 https://github.com/fadihattab/mern-store
+
+---
+
+### 🎓 Moodle LMS Platform
+
+Customized Moodle learning management system with cloud deployment.
+
+🔗 https://github.com/fadihattab/moodle-project
