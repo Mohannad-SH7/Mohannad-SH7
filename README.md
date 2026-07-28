@@ -50,15 +50,24 @@ A modern personal links platform inspired by Linktree with authentication and cu
 
 ---
 
-### 🎮 Unity Game
+### 🎮 Cat Mat
+A 2D pixel art platformer where you play as a brave cat on a quest 
+through a mystical forest. Collect fruits, avoid traps, and explore the world.
 
-A 2D platformer game developed using Unity featuring player movement, animations, collectibles, and multiple game mechanics.
+🖥️ Platform: Windows
+🔗 [Download (.exe)](https://github.com/Mohannad-SH7/my-games/releases/download/v2.0.0/catmat.exe)
 
-🔗 https://github.com/YourUsername/Unity-Platformer
+---
+
+### 🎮 The Maze Runner
+A thrilling maze escape game where you navigate through challenging levels.
+
+📱 Platform: Android
+🔗 [Download (.apk)](https://github.com/Mohannad-SH7/my-games/releases/download/v1.0.0/the.maze.runner.apk)
 
 ---
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/Mohannad-SH7
-- LinkedIn: https://www.linkedin.com/in/mohannad-alshboul-a86087346
+- GitHub: [Follow Link](https://github.com/Mohannad-SH7)
+- LinkedIn: [Follow Link](https://www.linkedin.com/in/mohannad-alshboul-a86087346)
