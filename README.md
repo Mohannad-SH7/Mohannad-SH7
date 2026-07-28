@@ -61,4 +61,4 @@ A 2D platformer game developed using Unity featuring player movement, animations
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/Mohannad-SH7
-- LinkedIn: *(Add your LinkedIn URL)*
+- LinkedIn: https://www.linkedin.com/in/mohannad-alshboul-a86087346
